@@ -1,0 +1,4 @@
+Datu kopa: Student Performance Factors
+Avots: https://www.kaggle.com/datasets/lainguyn123/student-performance-factors
+Lejupielādes datums: 21.11.2026.
+Licence: CC0: Public Domain
